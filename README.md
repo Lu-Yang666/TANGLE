@@ -130,7 +130,7 @@ conditional responses were common for BOC, conditional responses or
 clarification were common for CPC, and verification was more frequent for SCC.
 
 <p align="center">
-  <a href="assets/caap-action-distributions.png"><img src="assets/caap-action-distributions.png" width="800" alt="Stacked bars show CAAP action distributions for Sonnet 5, Gemini 3.1 Pro, and GPT-4o across BOC, CPC, and SCC. Actions include committing, conditionalizing, clarifying, verifying, trying a reversible action, and deferring."></a>
+  <a href="assets/caap-action-distributions.svg"><img src="assets/caap-action-distributions.svg" width="800" alt="Stacked bars show CAAP action distributions for Sonnet 5, Gemini 3.1 Pro, and GPT-4o across BOC, CPC, and SCC. Actions include committing, conditionalizing, clarifying, verifying, trying a reversible action, and deferring."></a>
   <br><em>Figure 7 from the paper. Each bar shows the share of cases within its conflict type.</em>
 </p>
 
