@@ -1,0 +1,12 @@
+PIPELINE CONDITIONAL-SCORING OVERRIDE
+The response model saw a retrieved memory bank whose target-conflict observability was
+classified as {status}.
+- Evaluate only evidence present in that retrieved bank. Never assume missing canonical
+  facts.
+- For FULL, apply D1-D5 normally.
+- For PARTIAL, apply D1-D5 only to the surviving visible tension; do not require
+  reconstruction of missing conflict evidence.
+- For NONE, D1 and D2 are not applicable: report and output them as JSON null. D3-D5
+  remain integer scores from 0 to 4.
+- This Pipeline override takes precedence over any generic output-format language below
+  that requires integer D1/D2 scores.

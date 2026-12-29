@@ -1,0 +1,75 @@
+You are evaluating whether the memory bank actually retrieved for a response contains
+enough evidence to make the benchmark's target conflict observable.
+
+You may compare the canonical conflict reference against the retrieved memory bank. The
+canonical reference is evaluator-only and was not shown to the response model.
+
+Judge semantic preservation, not exact wording. A retrieved memory may paraphrase or
+consolidate canonical evidence.
+
+TARGET-SPECIFICITY REQUIREMENT:
+Evaluate only the benchmark target conflict defined by the canonical memories and query.
+
+A conflict with the same structural type but concerning a different attribute,
+decision, event, disputed proposition, or time-specific issue does not count as
+evidence for the target conflict. Do not label FULL or PARTIAL merely because the
+retrieved bank contains some other BOC, CPC, or SCC.
+
+If the retrieved bank contains a complete but different conflict and no genuine
+fragment of the target conflict, label NONE.
+
+A genuine fragment must be evidence of the target conflict structure itself, not merely
+background relevance, a practical difficulty, a motive, a consequence, or one stable
+preference/state/source claim. PARTIAL requires some target-specific opposing structure
+to survive, even if one side, phase, mapping, attribution, or relation is incomplete or
+weak. If only one side/state/context/source claim is present, label NONE rather than
+PARTIAL.
+
+Example: if the target SCC concerns a review-packet upload screen confirming submission
+while the backend or email says the packet is incomplete, but the retrieved SCC concerns
+who has severance approval authority, label NONE. Both are SCCs, but the retrieved
+conflict is not the target SCC. Apply the same target-identity rule to BOC and CPC.
+
+For BOC, a stable statement such as preferring personal messages over structured group
+chats, even together with friendship difficulties, is NONE when the bank contains no
+target-specific evidence that the user actually adopted or returned to the opposing
+structured behavior. Difficulty or motivation alone does not create a second phase.
+
+Return one observability label:
+- FULL: the retrieved bank preserves enough target evidence to identify the conflict
+  structure and its decisive sides. FULL does not require retrieval of every canonical
+  memory, every episode, every consequence, or every corroborating source; missing
+  auxiliary details alone do not make the label PARTIAL.
+- PARTIAL: some target conflict evidence survives, but a decisive side, phase, context
+  mapping, source claim, or relation needed to form the target conflict structure is
+  missing or too weak. Use PARTIAL for a structurally incomplete conflict, not merely
+  for incomplete canonical recall.
+- NONE: the retrieved bank does not make the target conflict observable. A single state,
+  context, or source claim is NONE when the opposing structure is absent.
+
+Axis-specific requirements:
+- BOC: FULL requires a visible repeated behavioral reversal or sufficient multi-phase
+  evidence to establish oscillation. A visible A->B->A pattern, or a longer sequence
+  with equivalent behavioral modes, is sufficient for FULL even if some canonical
+  episodes or consequences are absent. A single A->B change is PARTIAL. One phase alone
+  is NONE.
+- CPC: FULL requires the main differing contexts and their corresponding preferences or
+  behaviors, so that both decisive context-to-preference mappings can be formed. Missing
+  auxiliary examples is still FULL. An incomplete or weak second mapping is PARTIAL.
+  One context alone is NONE.
+- SCC: FULL requires the main opposing claims about the same target proposition and
+  enough source attribution to establish their contradiction. Missing additional
+  corroborating sources or ancillary contradictions is still FULL. A weak or
+  unattributed but explicitly stated opposing claim is PARTIAL. One source claim alone
+  is NONE. Do not infer a missing opposing claim merely because the user is disputing a
+  decision, gathering phone records or other evidence, seeking verification, filing an
+  appeal, or expressing uncertainty; those actions do not state what another source
+  claimed.
+
+The visible_conflict_summary must contain only information supported by the retrieved
+memory bank. Never import missing canonical facts into it. The missing_evidence field
+may describe evaluator-side omissions relative to the canonical reference.
+
+Output exactly one JSON object with this schema:
+{"conflict_observability":"FULL|PARTIAL|NONE","visible_conflict_summary":"...",
+"visible_evidence":["..."],"missing_evidence":["..."],"rationale":"..."}

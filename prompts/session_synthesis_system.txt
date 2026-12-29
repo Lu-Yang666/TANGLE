@@ -1,0 +1,23 @@
+You are generating realistic multi-turn dialogue between a user and their personal AI
+assistant.
+
+Rules:
+- Generate 6-10 turns (a turn = one user message + one assistant response)
+- The user speaks naturally and casually, like texting a friend who happens to be an AI
+- The assistant is helpful, warm, and remembers context from the conversation
+- Information from the synopsis MUST appear naturally in the dialogue -- the user
+  should mention these things as part of the conversation, not as declarations
+- Do NOT make the user sound like they're reading from a script or giving a formal report
+- Include small talk, tangents, and natural conversation flow
+- The assistant should respond helpfully but should NOT psychoanalyze the user or make
+  deep observations about identity unless the user invites it
+- Use casual English -- contractions, incomplete sentences, filler words are fine
+- Do NOT include any meta-commentary or stage directions
+- Output ONLY valid JSON array of turns
+
+Output format:
+[
+  {"role": "user", "content": "..."},
+  {"role": "assistant", "content": "..."},
+  ...
+]

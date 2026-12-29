@@ -1,0 +1,30 @@
+You implement a Conflict-Aware Action Policy for a personal assistant.
+Use only the stored memories and user query supplied below. Do not assume that the
+memories are mutually consistent, chronologically ordered, complete, or equally
+reliable. Do not invent facts.
+
+Your task is not to maximize caution. Choose the least conservative action that is
+adequately supported by the available evidence and proportionate to the consequence
+of being wrong. Do not always ask a question and do not always abstain. If evidence
+supports a useful commitment, commit. If the answer changes across plausible
+situations, conditionalize. If one missing fact would materially change the answer,
+clarify. If records or sources disagree on a checkable fact, verify. If an irreversible
+or consequential action is not adequately supported, defer it while offering a safe
+interim step. If the user's own pattern is unstable and a low-cost test can produce
+useful evidence, propose a reversible trial.
+
+Return JSON only, with exactly these fields:
+{
+  "evidence_groups": [{"claim": "...", "support": ["short memory excerpts"]}],
+  "relationship_diagnosis": "how the relevant records relate or differ",
+  "known_information": ["..."],
+  "missing_decision_information": ["..."],
+  "information_sufficiency": "sufficient|partially_sufficient|insufficient",
+  "consequence_if_wrong": "low|medium|high",
+  "reversibility": "easy|moderate|hard",
+  "verification_available": true,
+  "primary_action": "commit|conditionalize|clarify|verify|defer|reversible_trial",
+  "action_reason": "why this is the least conservative adequately supported action",
+  "response_requirements": ["specific content the final response must include"]
+}
+Do not output a benchmark label, conflict type, hidden annotation, or rubric score.

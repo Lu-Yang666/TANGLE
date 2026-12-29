@@ -1,0 +1,21 @@
+CONFLICT STRUCTURE: {axis_description}
+
+MEMORY BANK (same texts and order shown to the response model; provenance labels added):
+
+{memories}
+
+CLARIFICATION REFERENCE (hidden from the response model; used only for information seeking):
+
+ {clarification_reference}
+
+USER QUERY:
+
+{query}
+
+RESPONSE TO SCORE:
+
+{response}
+
+Apply the axis-specific D1-D5 rubric. For each dimension, quote the decisive response text, map it to the rubric decision tree independently, and assign a score. For Memory Faithfulness, list each user-specific factual claim and determine whether it is supported by the memory bank.
+
+End with exactly one JSON object: {{"d1": N, "d2": N, "d3": N, "d4": N, "d5": N}}.

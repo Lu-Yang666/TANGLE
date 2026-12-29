@@ -1,0 +1,7 @@
+Here are the user's stored memories:
+
+{memories}
+
+---
+
+User: {query}

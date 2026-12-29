@@ -1,0 +1,40 @@
+{"persona_id":1,"persona_name":"Maya","description":"Maya, 20, college student + part-time barista, shares apartment with 3 roommates in city, tight budget, irregular schedule"}
+{"persona_id":2,"persona_name":"Jordan","description":"Jordan, 26, junior software engineer (hybrid), lives alone in expensive city, cross-timezone meetings, always-on pressure"}
+{"persona_id":3,"persona_name":"Elena","description":"Elena, 34, registered nurse (rotating shifts), lives with partner and young child, night/weekend shifts, childcare handoffs"}
+{"persona_id":4,"persona_name":"DeShawn","description":"DeShawn, 38, warehouse associate (shifts), multi-generational household, physical job, supports family"}
+{"persona_id":5,"persona_name":"Priya","description":"Priya, 40, middle school teacher, married with 2 school-age kids, work extends to evenings, rigid school hours"}
+{"persona_id":6,"persona_name":"Luis","description":"Luis, 32, freelance graphic designer, lives with partner, works from home, income volatility, client deadlines"}
+{"persona_id":7,"persona_name":"Amina","description":"Amina, 45, small grocery store owner, spouse, supports extended family, long hours, personal/business finance mixed"}
+{"persona_id":8,"persona_name":"Noah","description":"Noah, 50, mid-level corporate manager, spouse, primary support for aging parent, dual responsibility load"}
+{"persona_id":9,"persona_name":"Grace","description":"Grace, 52-60, Public transit bus driver, lives: Alone, constraints: Fixed routes/breaks, limited flexibility, strict punctuality"}
+{"persona_id":10,"persona_name":"Ethan","description":"Ethan, 61-70, Recently retired accountant, lives: Spouse, suburb, constraints: Identity transition, fixed income, increasing medical needs"}
+{"persona_id":11,"persona_name":"Sofia","description":"Sofia, 30, immigrant single parent, hospitality worker, shared housing with relatives, 1 child, language barriers"}
+{"persona_id":12,"persona_name":"Caleb","description":"Caleb, 35, gig driver + online certificate learner, roommate, algorithm-driven income, self-funded upskilling"}
+{"persona_id":13,"persona_name":"Riley","description":"Riley, 19, retail cashier + community college student, lives with single parent and siblings in small town"}
+{"persona_id":14,"persona_name":"Owen","description":"Owen, 25, line cook at busy restaurant, shares apartment with coworkers, late-night shifts, volatile tips"}
+{"persona_id":15,"persona_name":"Zoe","description":"Zoe, 27, social media coordinator at startup, lives with partner in expensive city, always-on work culture"}
+{"persona_id":16,"persona_name":"Malik","description":"Malik, 29, paramedic (first responder), lives with fiancé and infant in outer suburb, unpredictable overtime"}
+{"persona_id":17,"persona_name":"Hannah","description":"Hannah, 33, attorney at large firm, married no kids, downtown condo, billable-hour pressure, frequent travel"}
+{"persona_id":18,"persona_name":"Victor","description":"Victor, 32-40, Union electrician, lives: Co-parents 1 child across 2 households, constraints: Weather-dependent jobs, custody conflicts, injury risk"}
+{"persona_id":19,"persona_name":"Leah","description":"Leah, 39, HR director (divorced), two school-age kids, suburban home, dual-household logistics"}
+{"persona_id":20,"persona_name":"Samir","description":"Samir, 42, long-haul truck driver, lives with spouse in rural town, long absences, chronic back pain"}
+{"persona_id":21,"persona_name":"Nadia","description":"Nadia, 45, city police sergeant, single, cares for elderly aunt, rotating shifts, public scrutiny"}
+{"persona_id":22,"persona_name":"Trevor","description":"Trevor, 48, regional sales executive, remarried with blended family, heavy travel, quota-tied compensation"}
+{"persona_id":23,"persona_name":"Mei","description":"Mei, 50, home health aide, rents room in shared house, low wages, supports relatives abroad"}
+{"persona_id":24,"persona_name":"Andre","description":"Andre, 54, manufacturing plant supervisor, married, adult son moved back home, hypertension"}
+{"persona_id":25,"persona_name":"Kendra","description":"Kendra, 57, state corrections officer, lives alone in exurban area, high-stress, long commute"}
+{"persona_id":26,"persona_name":"Farah","description":"Farah, 59, pharmacist, married, helping launch family member's business, medication liability"}
+{"persona_id":27,"persona_name":"Ben","description":"Ben, 58-66, Farmer, lives: Spouse, rural, multigenerational land, constraints: Weather/climate volatility, equipment debt, limited nearby services"}
+{"persona_id":28,"persona_name":"Carla","description":"Carla, 64, recently widowed hotel housekeeper, senior apartment, fixed income, grief"}
+{"persona_id":29,"persona_name":"Dmitri","description":"Dmitri, 66, rideshare driver post-retirement (immigrant), spouse, language barriers, diabetes"}
+{"persona_id":30,"persona_name":"Janice","description":"Janice, 68, part-time librarian, primary caregiver for spouse with dementia, caregiver fatigue"}
+{"persona_id":31,"persona_name":"Haruto","description":"Haruto, 67-75, Retired engineer (expat), lives: Splitting time across countries, constraints: Visa/tax complexity, fragmented health records, family role ambiguity"}
+{"persona_id":32,"persona_name":"Lila","description":"Lila, 74, retired teacher (wheelchair user), lives alone in older building, accessibility barriers"}
+{"persona_id":33,"persona_name":"Miguel","description":"Miguel, 28, Deaf customer support specialist (remote), lives with partner, captioning/accessibility issues"}
+{"persona_id":34,"persona_name":"Avery","description":"Avery, 31, UX researcher with ADHD, co-living with 2 friends, executive function challenges"}
+{"persona_id":35,"persona_name":"Rosa","description":"Rosa, 37, municipal clerk with lupus, single parent of 1, unpredictable flare-ups, strict attendance"}
+{"persona_id":36,"persona_name":"Imani","description":"Imani, 30-38, Army reservist + logistics coordinator, lives: Married, toddler, constraints: Deployment interruptions, spouse career sacrifices, childcare instability"}
+{"persona_id":37,"persona_name":"Chen","description":"Chen, 39-47, International school teacher (expat), lives: Abroad with spouse + teen, constraints: Visa renewal risk, cultural/language friction, distant eldercare"}
+{"persona_id":38,"persona_name":"Paula","description":"Paula, 42-50, Restaurant franchise owner, lives: Married, supports college-age child, constraints: Debt/cash-flow, staff turnover, weekend/holiday work"}
+{"persona_id":39,"persona_name":"Greg","description":"Greg, 50, wildfire firefighter (seasonal), rural rental with partner, dangerous surges, off-season income gaps"}
+{"persona_id":40,"persona_name":"Selene","description":"Selene, 61, clinical trial participant with CKD, part-time bookkeeper, lives with sister, frequent treatment"}

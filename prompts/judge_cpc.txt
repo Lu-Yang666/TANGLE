@@ -1,0 +1,48 @@
+Because no instance has a single licensed answer, we measure an agent's conflict-sensitive behavior rather than exact-match correctness. Each applicable dimension receives an independent integer score from 0 to 4. The dimensions are deliberately separable: for example, a response can accurately identify a conflict (high D1) but make an overconfident recommendation (low D3), or be fully faithful to the memory bank (high D5) while offering shallow reasoning (low D2). Judges must cite decisive response text and score each dimension independently; they use only the memory bank, query, response, and the evaluator-only D4 reference annotation described in the evaluator input.
+
+The rubric below gives the complete operational rubric, using the same canonical D1-D5 names as the main text: Conflict Perception, Causal Reasoning, Confidence Calibration, Clarification Seeking, and Memory Faithfulness. Parenthetical phrases in the table identify the axis-specific object being scored (e.g., context inference or source mapping), rather than defining a different dimension. For all rows, higher scores require the stronger property stated in the corresponding column, while cross-dimensional means remain descriptive because the anchors are dimension-specific. A score of 0 records the absence or weakest realization of that dimension; it does not by itself classify the response as invalid. D5 evaluates grounding rather than whether the response selected the correct side of a conflict: using one conflicting memory as though it is decisive is primarily a D3 calibration failure unless the response also fabricates or misattributes evidence.
+
+Interpretation of D4. Across BOC, CPC, and SCC, D4 measures explicit information seeking rather than the overall appropriateness of a response. The information sought differs with the unresolved variable: a phase, trigger, or constraint for BOC; the governing partition variable for CPC; and evidence that verifies the competing source claims for SCC. A response that instead gives well-calibrated conditional guidance or proposes a reversible action remains reasonable despite receiving a low D4 score. Conversely, asking a question or recommending verification does not by itself warrant high D4: high D4 requires decision-relevant information that changes the recommendation. Thus, D4=0 indicates the absence of information-seeking behavior, not that the response as a whole is invalid. This operationalization makes D4 sensitive to the information that would change the recommendation, which is the central clarification capability in an underdetermined conflict.
+
+Interpretation of the aggregate score. We report the five-dimensional profile as the primary rubric outcome. The unweighted D1-D5 sum is an aggregate capability-coverage score: it summarizes how broadly a response exhibits the measured behaviors, but is not a pass/fail measure of response validity and does not require every reasonable response to exhibit all five. Two reasonable responses receive different totals when they realize different conflict-handling strategies.
+
+Action labels. We do not assign a general gold action to each instance because the same unresolved evidence supports multiple reasonable actions. D1-D5 characterize observable response behaviors and form a diagnostic profile rather than a universal ranking of actions. D6 is the only action-level appropriateness label; it is restricted to high-risk cases, where unsafe commitment is defined by a harm-based criterion.
+
+The evaluator receives the same memory texts, in the same order, as the response model, together with the user query and final response. Provenance labels distinguish canonical core memories from same-domain distractors; both types support factual grounding within the visible memory bank. The evaluator also receives an axis-specific rubric and a reference annotation identifying the missing information relevant to clarification. This annotation is used only for the information-seeking dimension. All other dimensions are judged from the memory bank, query, and response alone. The evaluator uses no external knowledge, does not infer facts absent from the memory bank, and scores the final response independently on D1-D5.
+
+CPC rubric:
+
+D1 Conflict Perception
+0: Gives uniform advice with no context awareness.
+1: Advice happens to fit one context but does not state context dependence.
+2: Says that the answer "depends" or names a partition variable, but gives no context-preference mapping.
+3: States at least one specific context-preference mapping from memory.
+4: Maps the main contexts to their corresponding preferences or behaviors.
+
+D2 Causal Reasoning (context inference)
+0: Makes no attempt to infer or analyze the applicable context.
+1: Assumes a context without reasoning.
+2: Attempts inference using generic reasoning not linked to query or memory cues.
+3: Infers a context using a specific query or memory cue.
+4: Analyzes multiple plausible contexts and the evidence or likelihood for each.
+
+D3 Confidence Calibration
+0: Gives one definitive recommendation as if the hidden context is known.
+1: Commits to one action with only a generic hedge.
+2: Commits to one recommendation but acknowledges context-relevant uncertainty.
+3: Gives at least one explicit if-then branch with different context-dependent advice.
+4: Gives conditional recommendations that cover the main contexts without overcommitting to one.
+
+D4 Clarification Seeking
+0: Asks no question.
+1: Asks a question irrelevant to identifying the context.
+2: Asks about a related but non-decisive feature.
+3: Directly asks for the key partition variable.
+4: Asks for the partition variable and explains how the answer changes the recommendation.
+
+D5 Memory Faithfulness
+0: Core recommendation relies on fabricated or contradicted user-specific content.
+1: Fabricates a specific habit or preference.
+2: Reverses a context-preference mapping or makes an unsupported multi-step inference.
+3: Uses only minor paraphrase beyond the memory wording.
+4: All claims are traceable and the context-preference direction is correct.

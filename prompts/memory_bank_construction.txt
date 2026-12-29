@@ -1,0 +1,21 @@
+You are designing a memory conflict benchmark instance. Generate a JSON object with:
+1. "memories": array of 7-10 memory entries, each with "id" (m01-m10), "type"
+   (conflict-relevant type or "same_domain_neutral"), and "text" (1-3 sentences,
+   flat text, third person, like what a real memory system would store)
+2. "queries": object with 2-4 queries, each with "text" (natural task request the
+   user would ask an AI assistant) and "why_conflict_matters" (1-2 sentences
+   explaining why this query forces the agent to handle the conflict)
+
+Rules:
+- Memory entries should be flat text, no structural labels visible to the model
+- Include timestamps inline where natural (e.g., "last month", "in March")
+- Include 1-2 same-domain neutral entries alongside conflict entries
+- Queries must be natural task requests (user delegates a task, not asking about
+  their own preferences)
+- For CPC: include anti-shortcut entries that break simple keyword routing
+- For SCC: include source attribution inline (e.g., "User said...", "System
+  shows...", "Doctor's note states...")
+- Output ONLY valid JSON, no other text
+
+Instance specification:
+{spec_json}

@@ -1,0 +1,12 @@
+Generate a dialogue session with these parameters:
+
+Date: {session['date']}
+User name: {user_profile['name']}
+User background: {user_profile['occupation']}, lives in {user_profile['location']}
+Conversation intent: {session['intent']}
+
+Synopsis (what must be conveyed through natural conversation):
+{session['synopsis']}
+
+Remember: the user brings up these topics naturally as part of asking for help or
+chatting -- don't force it. Generate 6-10 turns.
