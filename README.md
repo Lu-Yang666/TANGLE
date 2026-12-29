@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2608.13921"><img alt="TANGLE paper on arXiv" src="assets/badge-arxiv.png" width="132" height="26"></a>
-  <a href="https://huggingface.co/datasets/Downton/TANGLE"><img alt="Browse the TANGLE dataset" src="assets/badge-dataset.png" width="129" height="26"></a>
+  <a href="https://arxiv.org/abs/2608.13921"><img alt="TANGLE paper on arXiv" src="assets/badge-arxiv.svg" width="132" height="26"></a>
+  <a href="https://huggingface.co/datasets/Downton/TANGLE"><img alt="Browse the TANGLE dataset" src="assets/badge-dataset.svg" width="129" height="26"></a>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@ selects actions based on the available evidence.
 </p>
 
 <p align="center">
-  <a href="assets/benchmark-overview.png"><img src="assets/benchmark-overview.png" width="800" alt="TANGLE benchmark overview showing three conflict types, the Oracle and Pipeline tracks, and the five scoring dimensions."></a>
+  <a href="assets/benchmark-overview.svg"><img src="assets/benchmark-overview.svg" width="800" alt="TANGLE benchmark overview showing three conflict types, the Oracle and Pipeline tracks, and the five scoring dimensions."></a>
 </p>
 
 ## 💬 Conflict Examples
@@ -108,7 +108,7 @@ guidance, verification, or a reversible action can be appropriate when the
 evidence supports it.
 
 <p align="center">
-  <a href="assets/oracle-behavior.png"><img src="assets/oracle-behavior.png" width="800" alt="Mean Oracle rubric scores by dimension across five response models and 541 cases. Clarification seeking (D4) averages 1.48 out of 4 under GPT-5.4 and 1.66 under Claude Opus 4.7."></a>
+  <a href="assets/oracle-behavior.svg"><img src="assets/oracle-behavior.svg" width="800" alt="Mean Oracle rubric scores by dimension across five response models and 541 cases. Clarification seeking (D4) averages 1.48 out of 4 under GPT-5.4 and 1.66 under Claude Opus 4.7."></a>
 </p>
 
 ### 🔎 Oracle vs. Pipeline Comparison
@@ -118,7 +118,7 @@ memory systems. In every system, both judges scored conflict perception (D1)
 and causal reasoning (D2) lower with partial than with full observability.
 
 <p align="center">
-  <a href="assets/pipeline-observability.png"><img src="assets/pipeline-observability.png" width="800" alt="Share of retrieved memory banks with full target-conflict observability. Letta 91.7%, Mem0 69.1%, A-mem 47.0%, MemOS 46.2%."></a>
+  <a href="assets/pipeline-observability.svg"><img src="assets/pipeline-observability.svg" width="800" alt="Share of retrieved memory banks with full target-conflict observability. Letta 91.7%, Mem0 69.1%, A-mem 47.0%, MemOS 46.2%."></a>
 </p>
 
 ### 🧭 Evidence-Compatible Action Selection
